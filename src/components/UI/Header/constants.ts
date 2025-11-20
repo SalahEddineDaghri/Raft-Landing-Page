@@ -33,4 +33,12 @@ export const links = [
     url: '/',
     linkTo: 'About',
   },
+    {
+    url: '/',
+    linkTo: 'Contact',
+  },
+    {
+    url: '/',
+    linkTo: 'FaQ',
+  },
 ];

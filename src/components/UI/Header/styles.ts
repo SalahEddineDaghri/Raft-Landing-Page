@@ -36,12 +36,12 @@ export const BurgerMenu = styled.div`
   @media (max-width: 768px) {
     display: block;
     padding: 0.5rem;
-
     div {
       position: absolute;
       background: var(--emerald);
       width: '250px';
       height: '300px';
+      
       border-radius: 25px;
       z-index: 1;
       top: 50px;
